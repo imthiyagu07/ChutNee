@@ -1,0 +1,41 @@
+.hero-section{
+    background-image: url('https://res.cloudinary.com/dfugubwxk/image/upload/v1761457612/hero_bcyca8.png');
+    height: 95vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.hero-container{
+    padding: 20px;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-title{
+    color: #FFFEEB;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 77px;
+    line-height: 100%;
+    margin-bottom: 20px;
+}
+
+.view-menu-btn{
+    background-color: #008DC8;
+    padding: 10px;
+    margin-right: 10px;
+    color: #FFFEEB;
+    width: 100px;
+    border-radius: 5px;
+}
+
+.book-table-btn{
+    background-color: #FE1795;
+    padding: 10px;
+    color: #FFFEEB;
+    width: 100px;
+    border-radius: 5px;
+}

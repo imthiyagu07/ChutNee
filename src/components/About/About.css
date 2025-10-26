@@ -1,0 +1,35 @@
+.about-section{
+    background-color: #FFFEEB;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.about-img{
+    width: 300px;
+}
+
+.about-title{
+    color: #EC1D84;
+    font-weight: 400;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.about-description{
+    color: #874063;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 100%;
+    margin-bottom: 12px;
+}
+
+.aboutus-btn{
+    background-color: #EC1D84;
+    padding: 10px;
+    border-radius: 3px;
+    color: #fff;
+}

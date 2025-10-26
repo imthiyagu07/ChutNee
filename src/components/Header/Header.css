@@ -1,0 +1,82 @@
+.info-bar{
+    background-color: #009C86;
+    padding: 10px;
+    color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.info-bar-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon {
+    font-size: 10px;
+}
+
+.arange-row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.info-bar-text{
+    font-size: 10px;
+    margin-left: 3px;
+    padding-bottom: 2px;
+}
+
+.navbar-container{
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    width: 100px;
+}
+
+button{
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+.nav-icon{
+    font-size: 27px;
+    color: #fff;
+}
+
+.nav-items{
+    background: rgba(180, 178, 178, 0.12);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(7.3px);
+    -webkit-backdrop-filter: blur(4.3px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    font-size: 22px;
+    height: 70vh;
+    color: #fff;
+}
+
+.hidden{
+    display: none;
+}
+
+.reservation-btn{
+    background-color: #FFFEEB;
+    padding: 10px;
+    width: 100px;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
