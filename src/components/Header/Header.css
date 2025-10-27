@@ -72,6 +72,10 @@ button{
     display: none;
 }
 
+.nav-links{
+  display: none;
+}
+
 .reservation-btn{
     background-color: #FFFEEB;
     padding: 10px;
@@ -79,4 +83,87 @@ button{
     border-radius: 5px;
     font-size: 15px;
     outline: none;
+}
+
+@media (min-width: 768px) {
+  .info-bar {
+    padding: 12px 30px;
+  }
+
+  .info-bar-text {
+    font-size: 12px;
+  }
+
+  .icon {
+    font-size: 13px;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  .navbar-container {
+    padding: 25px 40px;
+  }
+
+  .nav-links{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: #fff;
+    font-size: 15px;
+  }
+
+  .nav-items {
+    flex-direction: row;
+    justify-content: space-evenly;
+    height: auto;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+    gap: 20px;
+    font-size: 16px;
+  }
+
+  .nav-icon {
+    display: none;
+  }
+
+  .reservation-btn {
+    width: 130px;
+    padding: 12px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .info-bar {
+    padding: 15px 80px;
+    font-size: 14px;
+  }
+
+  .info-bar-text {
+    font-size: 13px;
+  }
+
+  .logo {
+    width: 140px;
+  }
+
+  .navbar-container {
+    padding: 25px 100px;
+  }
+
+  .nav-items {
+    gap: 35px;
+    font-size: 18px;
+  }
+
+  .reservation-btn {
+    width: 150px;
+    padding: 12px 18px;
+    font-size: 17px;
+  }
 }

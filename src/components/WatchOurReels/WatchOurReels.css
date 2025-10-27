@@ -1,0 +1,60 @@
+.reels-section{
+    background-color: #FFFEEB;
+    padding: 30px;
+    text-align: center;
+    margin-top: -120px;
+}
+
+.reels-title{
+    color: #EC1D84;
+    font-weight: 400;
+    margin-bottom: 13px;
+}
+
+.reels-content {
+    color: #874063;
+    font-weight: 400;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.reels-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 20px;
+  justify-content: flex-start;
+}
+
+.reels-container::-webkit-scrollbar {
+  display: none;
+}
+
+.reels-img {
+  flex: 0 0 auto;                 
+  width: 300px;
+  height: 400px;
+  border-radius: 12px;
+  object-fit: cover;
+  scroll-snap-align: center;       
+  transition: transform 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .reels-img {
+    width: 220px;
+    height: 300px;
+  }
+  .reels-section{
+    margin: 0px;
+  }
+}
+
+@media (max-width: 480px) {
+  .reels-img {
+    width: 180px;
+    height: 240px;
+  }
+}

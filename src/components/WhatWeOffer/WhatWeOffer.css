@@ -14,6 +14,7 @@
 .whatweoffer-container{
     display: flex;
     flex-direction: row;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 10px;
 }
@@ -27,4 +28,52 @@
 
 .whatweoffer-img{
     width: 150px;
+}
+
+@media (min-width: 768px) {
+  .whatweoffer-section {
+    padding: 50px 40px;
+  }
+
+  .whatweoffer-title {
+    font-size: 36px;
+  }
+
+  .whatweoffer-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .whatweoffer-item {
+    width: 200px;
+  }
+
+  .whatweoffer-img {
+    width: 150px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .whatweoffer-section {
+    padding: 80px 100px;
+  }
+
+  .whatweoffer-title {
+    font-size: 42px;
+    margin-bottom: 40px;
+  }
+
+  .whatweoffer-container {
+    gap: 50px;
+  }
+
+  .whatweoffer-item {
+    width: 220px;
+  }
+
+  .whatweoffer-img {
+    width: 180px;
+  }
 }

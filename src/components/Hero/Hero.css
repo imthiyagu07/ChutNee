@@ -39,3 +39,71 @@
     width: 100px;
     border-radius: 5px;
 }
+
+@media (max-width: 600px) {
+  .hero-section {
+    height: 85vh;
+    background-position: center;
+
+  }
+
+  .hero-container {
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 38px;
+    line-height: 110%;
+    margin-bottom: 20px;
+  }
+
+  .view-menu-btn,
+  .book-table-btn {
+    width: 100%;
+    max-width: 250px;
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1023px) {
+  .hero-section {
+    height: 90vh;
+    background-position: center top;
+  }
+
+  .hero-container {
+    padding: 40px;
+  }
+
+  .hero-title {
+    font-size: 56px;
+    line-height: 105%;
+    margin-bottom: 25px;
+  }
+
+  .view-menu-btn,
+  .book-table-btn {
+    width: 130px;
+    padding: 10px 15px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-container {
+    padding: 20px 120px;
+  }
+
+  .hero-title {
+    font-size: 77px;
+  }
+
+  .view-menu-btn,
+  .book-table-btn {
+    width: 140px;
+    font-size: 17px;
+  }
+}

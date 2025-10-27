@@ -1,0 +1,22 @@
+.stayconnected-section {
+    background-color: #FFF0F8;
+    padding: 30px;
+}
+
+.stayconnected-title{
+    color: #EC1D84;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.stayconnected-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.stayconnected-img{
+    width: 200px;
+}

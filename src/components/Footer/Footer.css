@@ -1,0 +1,35 @@
+.footer-section{
+    background-color: #19AE9A;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: #fff;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+.footer-text{
+    margin-left: 10px;
+}
+
+.hortizontal-line{
+    width: 100%;
+    background-color: #fff;
+}
+
+.copyright{
+    text-align: center;
+}

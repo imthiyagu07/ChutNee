@@ -33,3 +33,60 @@
     border-radius: 3px;
     color: #fff;
 }
+
+@media (min-width: 768px) {
+  .about-section {
+    flex-direction: row; 
+    justify-content: space-around;
+    align-items: center;
+    text-align: left;
+    padding: 50px;
+  }
+
+  .about-img {
+    width: 350px;
+    order: -1;
+  }
+
+  .about-title {
+    font-size: 38px;
+  }
+
+  .about-description {
+    font-size: 16px;
+    max-width: 400px;
+    line-height: 140%;
+  }
+
+  .aboutus-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-section {
+    padding: 80px 120px;
+    gap: 60px;
+  }
+
+  .about-img {
+    width: 420px;
+    order: -1;
+  }
+
+  .about-title {
+    font-size: 45px;
+  }
+
+  .about-description {
+    font-size: 18px;
+    max-width: 500px;
+    line-height: 150%;
+  }
+
+  .aboutus-btn {
+    padding: 14px 30px;
+    font-size: 17px;
+  }
+}
